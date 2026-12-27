@@ -20,7 +20,7 @@ Keep that black screen and the two No answers in mind. I get back to them in 0x0
 
 The short version: I found two threat actors on one laptop, with no relation to each other. The first one had been living there for 102 days. The second one is the kit known as SCKit. Its operator got into the first one's server, used it to push his own agent to the laptop and uninstalled the first one's agents. Then the first one tried to throw him out. I have the timestamps for all of it.
 
-Both actors are already covered by published research (links in 0x11), mostly the delivery stage and the infrastructure. I am not going to repeat that work. What I hope to add is context from inside a victim machine: the scripts the operators ran after they got in, and evidence of one threat actor taking another one's place on the same host. That last part I did not find described anywhere.
+Both actors are already covered by published research (links in 0x10), mostly the delivery stage and the infrastructure. I am not going to repeat that work. What I hope to add is context from inside a victim machine: the scripts the operators ran after they got in, and evidence of one threat actor taking another one's place on the same host. That last part I did not find described anywhere.
 
 [![Infrastructure map of both actors](img/infrastructure_map.svg)](img/infrastructure_map.svg)
 
@@ -38,7 +38,7 @@ Both actors are already covered by published research (links in 0x11), mostly th
 
 On 6 September my friend clicked a link in an email and downloaded `document.zip` from `kabsoeualgovkil[.]com`. If you read the domain fast you see "gov" and "il" in it. If you read it slowly there is nothing there.
 
-The zip was password protected, so mail and download scanners could not look inside. The password was `181818`. My wordlist needed less than a second for it, so I would not call it a strong one.
+The zip was password protected, so mail and download scanners could not look inside. The password was `181818`. It was not hard to crack, a basic wordlist was enough.
 
 Inside there was a single file, `document.exe`. Windows recorded that it was started four times. I think this is simply what a silent installer looks like to a user: you double-click, nothing shows up, you try again. It already worked on the first click.
 
@@ -182,7 +182,7 @@ And yes, the laptop went offline at 13:37. I did not make it up.
 
 ## 0x0C Still alive?
 
-Between 24 and 27 December I checked both infrastructures in a passive way: public DNS, scan archives and a third-party scanning service. I did not connect to any of their systems myself.
+Between 24 and 27 December I checked both infrastructures in a passive way: public DNS, scan archives and a third-party scanning service.
 
 | | Up | Gone |
 |---|---|---|
@@ -199,18 +199,7 @@ The keylogger report starts with an explanation that nobody writes for himself: 
 
 A careful human developer could produce the same, so I leave it as a suspicion.
 
-## 0x0E Unknowns
-
-- What the phishing email said. It does not exist anymore.
-- Where the victim got the zip password from.
-- How the SCKit operator got into Decster's server.
-- If SCKit is one operator or several people who share the kit.
-- The content of the 10,541 character command. The log has only the length.
-- What the SCKit operator planned to do on the machine. He did not get the time (see 0x0A).
-- If something was actually stolen. I saw the tools and not the result.
-- Who they are. I am not doing attribution here.
-
-## 0x0F Lessons
+## 0x0E Lessons
 
 1. If you get an elevation prompt that you did not trigger, answer No. It worked here, even if this time it saved the wrong guy for an hour.
 2. Look for remote-support tools that nobody in the house or the company installed: services, scheduled tasks, folders under ProgramData. The exact names from this case are in the IoC files.
@@ -219,15 +208,15 @@ A careful human developer could produce the same, so I leave it as a suspicion.
 5. A password-protected archive that arrives by email is suspicious by itself. The password is there against your scanner.
 6. Finding one intruder does not mean there is only one. If I had stopped after Decster I would have missed half of the story.
 
-## 0x10 IoCs
+## 0x0F IoCs
 
-Addresses in this post are written with `[.]`. The full list for both actors (domains, IPs, hashes, host artifacts, Telegram bot and chat IDs) is in the repository as CSV, JSON and plain blocklists:
+The full list for both actors (domains, IPs, hashes, host artifacts, Telegram bot and chat IDs) is in the repository as CSV, JSON and plain blocklists:
 
 [github.com/arturik0/threatactors-roomate-problems/tree/main/iocs](https://github.com/arturik0/threatactors-roomate-problems/tree/main/iocs)
 
 A few notes on how this was done. The analysis was static only, in an offline VM, and nothing was executed. I did not log in to any attacker system and I did not use their tokens. The four Telegram bots were reported to Telegram on 27 December 2026. There are no victim details in this post or in the repository.
 
-## 0x11 Prior work
+## 0x10 Prior work
 
 These reports cover the same actors, and I recommend reading them for the delivery stage and the wider campaigns.
 
