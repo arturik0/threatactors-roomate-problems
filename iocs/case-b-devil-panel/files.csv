@@ -1,0 +1,4 @@
+case,type,value,note
+B-DevilPanel,sha256,74056c91188bc5de812f87690ba4191e672f4d1975cd03acc248b9a937c6214e,"installer MSI, ""Devil Panel Agent 01 (833bb5c713363008)"", ScreenConnect 25.3.4.9305"
+B-DevilPanel,msi-product-code,{29E82C59-701E-8DFA-3CE1-E385AC94F04D},
+B-DevilPanel,msi-upgrade-code,{9A591F9A-E064-1F17-833B-B5C713363008},

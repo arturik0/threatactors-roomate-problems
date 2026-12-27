@@ -1,0 +1,14 @@
+case,type,value,note
+A-Decster,sha256,0d881ad82ddf4ccdb18c899572405dddc0adc2e6d351f8531881bf736760b0c2,"document.zip (ZipCrypto, password 181818)"
+A-Decster,sha256,b5e405c15e0652dcdb3166163411e9c6bc9b8499a779a9d197319a79254736ab,"document.exe / c5wg7r.exe, SimpleHelp 5.4.5 client with attacker settings"
+A-Decster,sha1,ef423c2c3b23b95df7d2e4f1ba74e48bdb798524,document.exe
+A-Decster,md5,e02b1b43e09b2d9baad41b4d6079c1d7,document.exe
+A-Decster,simplehelp-shpkhash,9720ed443b18e17841f2b8df86dbd828eeaa6b46b4afd5e5eb674a7e02f8a7c7fc109d0a32986b8e2ff1db81c7e91e366410987537f960b3989094be9e9b691e,server key fingerprint
+A-Decster,filename,bin tool.bat,
+A-Decster,filename,key2.vbs,
+A-Decster,filename,key2new.vbs,
+A-Decster,filename,open_google_messages.vbs,
+A-Decster,filename,start blue_update.bat,
+A-Decster,filename,Remove-UnauthorizedScreenConnect.cmd,
+A-Decster,filename,Remove-DevilPanelAgent.cmd,
+A-Decster,filename,Stop-ScSpreader.cmd,

@@ -1,0 +1,6 @@
+theme: jekyll-theme-hacker
+title: Hackers Have Roommate Problems Too
+description: Two remote-access crews, one Windows laptop, and the fight between them.
+show_downloads: false
+exclude:
+  - README.md

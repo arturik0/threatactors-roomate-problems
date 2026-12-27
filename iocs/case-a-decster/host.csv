@@ -1,0 +1,14 @@
+case,type,value,note
+A-Decster,screenconnect-instance-id,f03c11bdbb58e479,ScreenConnect 25.1.10.9197
+A-Decster,screenconnect-instance-id,1899b441c2ac5f1c,ScreenConnect 25.1.10.9197
+A-Decster,screenconnect-instance-id,86f0d5a67d81b88d,ScreenConnect 25.1.10.9197
+A-Decster,path,C:\ProgramData\KeyLog\,
+A-Decster,path,C:\Users\Public\sc_update.pid,
+A-Decster,path,C:\ProgramData\JWrapper-Remote Access\,
+A-Decster,mutex,Local\KeyLogSingleton,
+A-Decster,service,Remote Access Service,"SimpleHelp, SYSTEM"
+A-Decster,string,LockedForm,
+A-Decster,string,Making sure it's you,
+A-Decster,string,WIN PIN:,
+A-Decster,string,KEYLOG CREDENTIAL HARVEST,
+A-Decster,string,SC_Stealth_Update_System_Screen,

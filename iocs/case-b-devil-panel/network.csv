@@ -1,0 +1,9 @@
+case,type,value,note
+B-DevilPanel,domain,newnewnew.gotdns.org,"relay, port 88"
+B-DevilPanel,domain,new.payproofkit.com,panel; CDN shows a malware warning
+B-DevilPanel,domain,new007.webhop.net,panel; gone by 24 Dec 2026
+B-DevilPanel,domain,servhosting.noqtapos.com,spreader
+B-DevilPanel,domain,sc.payproofkit.com,previously published
+B-DevilPanel,ipv4,130.94.16.184,"panel ""Devil Panel"" 443, relay 88"
+B-DevilPanel,ipv4,130.94.13.43,spreader
+B-DevilPanel,ipv4,155.94.150.39,previously published

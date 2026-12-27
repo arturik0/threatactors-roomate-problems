@@ -1,0 +1,7 @@
+*.sample
+*.exe
+*.msi
+*.zip
+.env
+_site/
+.jekyll-cache/

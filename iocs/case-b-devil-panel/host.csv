@@ -1,0 +1,13 @@
+case,type,value,note
+B-DevilPanel,screenconnect-instance-id,833bb5c713363008,
+B-DevilPanel,account,addmin,local administrator
+B-DevilPanel,scheduled-task,\ScPanel Install,
+B-DevilPanel,scheduled-task,\ScPanel Guard,
+B-DevilPanel,path,C:\Windows\Temp\ScTest.bat,
+B-DevilPanel,path,C:\Windows\Temp\scinstall.cmd,
+B-DevilPanel,path,C:\Users\Public\scdl\sc_guard.cmd,
+B-DevilPanel,path,%LOCALAPPDATA%\scclient\,
+B-DevilPanel,string,c=Trape,
+B-DevilPanel,string,UpdateConnect Software,
+B-DevilPanel,string,Windows Update Agent,
+B-DevilPanel,string,UpdateConnect.ClientService.exe,

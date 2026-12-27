@@ -1,0 +1,404 @@
+[
+  {
+    "case": "A-Decster",
+    "type": "domain",
+    "value": "kabsoeualgovkil.com",
+    "note": "phishing; gone by 24 Dec 2026"
+  },
+  {
+    "case": "A-Decster",
+    "type": "domain",
+    "value": "con.decster-ps.org",
+    "note": "ScreenConnect installer host; gone"
+  },
+  {
+    "case": "A-Decster",
+    "type": "domain",
+    "value": "relay.decster-ps.org",
+    "note": "ScreenConnect relay; gone"
+  },
+  {
+    "case": "A-Decster",
+    "type": "domain",
+    "value": "relay.storonger.com",
+    "note": "ScreenConnect relay"
+  },
+  {
+    "case": "A-Decster",
+    "type": "domain",
+    "value": "relay.werwedsdfg.com",
+    "note": "ScreenConnect relay"
+  },
+  {
+    "case": "A-Decster",
+    "type": "ipv4",
+    "value": "144.91.98.162",
+    "note": "SimpleHelp 8181/8081, ScreenConnect relay 8041"
+  },
+  {
+    "case": "A-Decster",
+    "type": "ipv4",
+    "value": "161.97.138.129",
+    "note": "SimpleHelp 8081, ScreenConnect relay 8041"
+  },
+  {
+    "case": "A-Decster",
+    "type": "ipv4",
+    "value": "169.58.239.210",
+    "note": "ScreenConnect relay 8041"
+  },
+  {
+    "case": "A-Decster",
+    "type": "url",
+    "value": "http://144.91.98.162:8181/access",
+    "note": "SimpleHelp update_url inside document.exe"
+  },
+  {
+    "case": "A-Decster",
+    "type": "sha256",
+    "value": "0d881ad82ddf4ccdb18c899572405dddc0adc2e6d351f8531881bf736760b0c2",
+    "note": "document.zip (ZipCrypto, password 181818)"
+  },
+  {
+    "case": "A-Decster",
+    "type": "sha256",
+    "value": "b5e405c15e0652dcdb3166163411e9c6bc9b8499a779a9d197319a79254736ab",
+    "note": "document.exe / c5wg7r.exe, SimpleHelp 5.4.5 client with attacker settings"
+  },
+  {
+    "case": "A-Decster",
+    "type": "sha1",
+    "value": "ef423c2c3b23b95df7d2e4f1ba74e48bdb798524",
+    "note": "document.exe"
+  },
+  {
+    "case": "A-Decster",
+    "type": "md5",
+    "value": "e02b1b43e09b2d9baad41b4d6079c1d7",
+    "note": "document.exe"
+  },
+  {
+    "case": "A-Decster",
+    "type": "simplehelp-shpkhash",
+    "value": "9720ed443b18e17841f2b8df86dbd828eeaa6b46b4afd5e5eb674a7e02f8a7c7fc109d0a32986b8e2ff1db81c7e91e366410987537f960b3989094be9e9b691e",
+    "note": "server key fingerprint"
+  },
+  {
+    "case": "A-Decster",
+    "type": "screenconnect-instance-id",
+    "value": "f03c11bdbb58e479",
+    "note": "ScreenConnect 25.1.10.9197"
+  },
+  {
+    "case": "A-Decster",
+    "type": "screenconnect-instance-id",
+    "value": "1899b441c2ac5f1c",
+    "note": "ScreenConnect 25.1.10.9197"
+  },
+  {
+    "case": "A-Decster",
+    "type": "screenconnect-instance-id",
+    "value": "86f0d5a67d81b88d",
+    "note": "ScreenConnect 25.1.10.9197"
+  },
+  {
+    "case": "A-Decster",
+    "type": "telegram-bot-id",
+    "value": "8627761537",
+    "note": "reported to Telegram 27 Dec 2026"
+  },
+  {
+    "case": "A-Decster",
+    "type": "telegram-bot-id",
+    "value": "7728169116",
+    "note": "reported to Telegram 27 Dec 2026"
+  },
+  {
+    "case": "A-Decster",
+    "type": "telegram-bot-id",
+    "value": "8868617799",
+    "note": "reported to Telegram 27 Dec 2026"
+  },
+  {
+    "case": "A-Decster",
+    "type": "telegram-chat-id",
+    "value": "8293873110",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "telegram-chat-id",
+    "value": "8434192693",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "telegram-chat-id",
+    "value": "8972550037",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "telegram-chat-id",
+    "value": "-5595236792",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "path",
+    "value": "C:\\ProgramData\\KeyLog\\",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "path",
+    "value": "C:\\Users\\Public\\sc_update.pid",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "path",
+    "value": "C:\\ProgramData\\JWrapper-Remote Access\\",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "mutex",
+    "value": "Local\\KeyLogSingleton",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "service",
+    "value": "Remote Access Service",
+    "note": "SimpleHelp, SYSTEM"
+  },
+  {
+    "case": "A-Decster",
+    "type": "filename",
+    "value": "bin tool.bat",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "filename",
+    "value": "key2.vbs",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "filename",
+    "value": "key2new.vbs",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "filename",
+    "value": "open_google_messages.vbs",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "filename",
+    "value": "start blue_update.bat",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "filename",
+    "value": "Remove-UnauthorizedScreenConnect.cmd",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "filename",
+    "value": "Remove-DevilPanelAgent.cmd",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "filename",
+    "value": "Stop-ScSpreader.cmd",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "string",
+    "value": "LockedForm",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "string",
+    "value": "Making sure it's you",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "string",
+    "value": "WIN PIN:",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "string",
+    "value": "KEYLOG CREDENTIAL HARVEST",
+    "note": ""
+  },
+  {
+    "case": "A-Decster",
+    "type": "string",
+    "value": "SC_Stealth_Update_System_Screen",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "domain",
+    "value": "newnewnew.gotdns.org",
+    "note": "relay, port 88"
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "domain",
+    "value": "new.payproofkit.com",
+    "note": "panel; CDN shows a malware warning"
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "domain",
+    "value": "new007.webhop.net",
+    "note": "panel; gone by 24 Dec 2026"
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "domain",
+    "value": "servhosting.noqtapos.com",
+    "note": "spreader"
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "domain",
+    "value": "sc.payproofkit.com",
+    "note": "previously published"
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "ipv4",
+    "value": "130.94.16.184",
+    "note": "panel \"Devil Panel\" 443, relay 88"
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "ipv4",
+    "value": "130.94.13.43",
+    "note": "spreader"
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "ipv4",
+    "value": "155.94.150.39",
+    "note": "previously published"
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "sha256",
+    "value": "74056c91188bc5de812f87690ba4191e672f4d1975cd03acc248b9a937c6214e",
+    "note": "installer MSI, \"Devil Panel Agent 01 (833bb5c713363008)\", ScreenConnect 25.3.4.9305"
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "screenconnect-instance-id",
+    "value": "833bb5c713363008",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "msi-product-code",
+    "value": "{29E82C59-701E-8DFA-3CE1-E385AC94F04D}",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "msi-upgrade-code",
+    "value": "{9A591F9A-E064-1F17-833B-B5C713363008}",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "telegram-bot-id",
+    "value": "9269360281",
+    "note": "reported to Telegram 27 Dec 2026"
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "telegram-chat-id",
+    "value": "-5247937511",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "account",
+    "value": "addmin",
+    "note": "local administrator"
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "scheduled-task",
+    "value": "\\ScPanel Install",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "scheduled-task",
+    "value": "\\ScPanel Guard",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "path",
+    "value": "C:\\Windows\\Temp\\ScTest.bat",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "path",
+    "value": "C:\\Windows\\Temp\\scinstall.cmd",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "path",
+    "value": "C:\\Users\\Public\\scdl\\sc_guard.cmd",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "path",
+    "value": "%LOCALAPPDATA%\\scclient\\",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "string",
+    "value": "c=Trape",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "string",
+    "value": "UpdateConnect Software",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "string",
+    "value": "Windows Update Agent",
+    "note": ""
+  },
+  {
+    "case": "B-DevilPanel",
+    "type": "string",
+    "value": "UpdateConnect.ClientService.exe",
+    "note": ""
+  }
+]

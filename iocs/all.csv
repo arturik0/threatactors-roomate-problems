@@ -1,0 +1,68 @@
+case,type,value,note
+A-Decster,domain,kabsoeualgovkil.com,phishing; gone by 24 Dec 2026
+A-Decster,domain,con.decster-ps.org,ScreenConnect installer host; gone
+A-Decster,domain,relay.decster-ps.org,ScreenConnect relay; gone
+A-Decster,domain,relay.storonger.com,ScreenConnect relay
+A-Decster,domain,relay.werwedsdfg.com,ScreenConnect relay
+A-Decster,ipv4,144.91.98.162,"SimpleHelp 8181/8081, ScreenConnect relay 8041"
+A-Decster,ipv4,161.97.138.129,"SimpleHelp 8081, ScreenConnect relay 8041"
+A-Decster,ipv4,169.58.239.210,ScreenConnect relay 8041
+A-Decster,url,http://144.91.98.162:8181/access,SimpleHelp update_url inside document.exe
+A-Decster,sha256,0d881ad82ddf4ccdb18c899572405dddc0adc2e6d351f8531881bf736760b0c2,"document.zip (ZipCrypto, password 181818)"
+A-Decster,sha256,b5e405c15e0652dcdb3166163411e9c6bc9b8499a779a9d197319a79254736ab,"document.exe / c5wg7r.exe, SimpleHelp 5.4.5 client with attacker settings"
+A-Decster,sha1,ef423c2c3b23b95df7d2e4f1ba74e48bdb798524,document.exe
+A-Decster,md5,e02b1b43e09b2d9baad41b4d6079c1d7,document.exe
+A-Decster,simplehelp-shpkhash,9720ed443b18e17841f2b8df86dbd828eeaa6b46b4afd5e5eb674a7e02f8a7c7fc109d0a32986b8e2ff1db81c7e91e366410987537f960b3989094be9e9b691e,server key fingerprint
+A-Decster,screenconnect-instance-id,f03c11bdbb58e479,ScreenConnect 25.1.10.9197
+A-Decster,screenconnect-instance-id,1899b441c2ac5f1c,ScreenConnect 25.1.10.9197
+A-Decster,screenconnect-instance-id,86f0d5a67d81b88d,ScreenConnect 25.1.10.9197
+A-Decster,telegram-bot-id,8627761537,reported to Telegram 27 Dec 2026
+A-Decster,telegram-bot-id,7728169116,reported to Telegram 27 Dec 2026
+A-Decster,telegram-bot-id,8868617799,reported to Telegram 27 Dec 2026
+A-Decster,telegram-chat-id,8293873110,
+A-Decster,telegram-chat-id,8434192693,
+A-Decster,telegram-chat-id,8972550037,
+A-Decster,telegram-chat-id,-5595236792,
+A-Decster,path,C:\ProgramData\KeyLog\,
+A-Decster,path,C:\Users\Public\sc_update.pid,
+A-Decster,path,C:\ProgramData\JWrapper-Remote Access\,
+A-Decster,mutex,Local\KeyLogSingleton,
+A-Decster,service,Remote Access Service,"SimpleHelp, SYSTEM"
+A-Decster,filename,bin tool.bat,
+A-Decster,filename,key2.vbs,
+A-Decster,filename,key2new.vbs,
+A-Decster,filename,open_google_messages.vbs,
+A-Decster,filename,start blue_update.bat,
+A-Decster,filename,Remove-UnauthorizedScreenConnect.cmd,
+A-Decster,filename,Remove-DevilPanelAgent.cmd,
+A-Decster,filename,Stop-ScSpreader.cmd,
+A-Decster,string,LockedForm,
+A-Decster,string,Making sure it's you,
+A-Decster,string,WIN PIN:,
+A-Decster,string,KEYLOG CREDENTIAL HARVEST,
+A-Decster,string,SC_Stealth_Update_System_Screen,
+B-DevilPanel,domain,newnewnew.gotdns.org,"relay, port 88"
+B-DevilPanel,domain,new.payproofkit.com,panel; CDN shows a malware warning
+B-DevilPanel,domain,new007.webhop.net,panel; gone by 24 Dec 2026
+B-DevilPanel,domain,servhosting.noqtapos.com,spreader
+B-DevilPanel,domain,sc.payproofkit.com,previously published
+B-DevilPanel,ipv4,130.94.16.184,"panel ""Devil Panel"" 443, relay 88"
+B-DevilPanel,ipv4,130.94.13.43,spreader
+B-DevilPanel,ipv4,155.94.150.39,previously published
+B-DevilPanel,sha256,74056c91188bc5de812f87690ba4191e672f4d1975cd03acc248b9a937c6214e,"installer MSI, ""Devil Panel Agent 01 (833bb5c713363008)"", ScreenConnect 25.3.4.9305"
+B-DevilPanel,screenconnect-instance-id,833bb5c713363008,
+B-DevilPanel,msi-product-code,{29E82C59-701E-8DFA-3CE1-E385AC94F04D},
+B-DevilPanel,msi-upgrade-code,{9A591F9A-E064-1F17-833B-B5C713363008},
+B-DevilPanel,telegram-bot-id,9269360281,reported to Telegram 27 Dec 2026
+B-DevilPanel,telegram-chat-id,-5247937511,
+B-DevilPanel,account,addmin,local administrator
+B-DevilPanel,scheduled-task,\ScPanel Install,
+B-DevilPanel,scheduled-task,\ScPanel Guard,
+B-DevilPanel,path,C:\Windows\Temp\ScTest.bat,
+B-DevilPanel,path,C:\Windows\Temp\scinstall.cmd,
+B-DevilPanel,path,C:\Users\Public\scdl\sc_guard.cmd,
+B-DevilPanel,path,%LOCALAPPDATA%\scclient\,
+B-DevilPanel,string,c=Trape,
+B-DevilPanel,string,UpdateConnect Software,
+B-DevilPanel,string,Windows Update Agent,
+B-DevilPanel,string,UpdateConnect.ClientService.exe,

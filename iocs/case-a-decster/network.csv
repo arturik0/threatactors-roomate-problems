@@ -1,0 +1,10 @@
+case,type,value,note
+A-Decster,domain,kabsoeualgovkil.com,phishing; gone by 24 Dec 2026
+A-Decster,domain,con.decster-ps.org,ScreenConnect installer host; gone
+A-Decster,domain,relay.decster-ps.org,ScreenConnect relay; gone
+A-Decster,domain,relay.storonger.com,ScreenConnect relay
+A-Decster,domain,relay.werwedsdfg.com,ScreenConnect relay
+A-Decster,ipv4,144.91.98.162,"SimpleHelp 8181/8081, ScreenConnect relay 8041"
+A-Decster,ipv4,161.97.138.129,"SimpleHelp 8081, ScreenConnect relay 8041"
+A-Decster,ipv4,169.58.239.210,ScreenConnect relay 8041
+A-Decster,url,http://144.91.98.162:8181/access,SimpleHelp update_url inside document.exe
