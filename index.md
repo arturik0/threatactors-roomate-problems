@@ -4,7 +4,7 @@ title: Hackers Have Roommate Problems Too
 description: Two remote-access crews, one Windows laptop, and the fight between them.
 ---
 
-*arturik0 · December 2026 · repo and IoCs: [github.com/arturik0/threatactors-roomate-problems](https://github.com/arturik0/threatactors-roomate-problems)*
+*December 2026*
 
 ![Decster and SCKit fighting over one laptop](img/decster-vs-sckit.png)
 
