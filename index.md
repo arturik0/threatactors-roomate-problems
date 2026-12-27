@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Hackers Have Roommate Problems Too
+title: Threat Actors Have Roommate Problems Too
 description: Two remote-access crews, one Windows laptop, and the fight between them.
 ---
 

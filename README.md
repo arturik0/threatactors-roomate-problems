@@ -1,4 +1,4 @@
-# Hackers Have Roommate Problems Too
+# Threat Actors Have Roommate Problems Too
 
 ![Decster and SCKit fighting over one laptop](img/decster-vs-sckit.png)
 
