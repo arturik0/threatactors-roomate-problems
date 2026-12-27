@@ -8,6 +8,8 @@ description: Two remote-access crews, one Windows laptop, and the fight between 
 
 ![Decster and SCKit fighting over one laptop](img/decster-vs-sckit.png)
 
+Investigating a compromised machine, reversing what the attackers left on it and trying to understand what they did and why is, for me, one of the most satisfying things to do in security. This case gave me more of it than I expected.
+
 ## 0x00 The call
 
 A friend called me and said he thinks something suspicious is going on with his laptop. The screen went black and a prompt asked him for administrator rights, and he had not started anything. He answered No. A few minutes later the same thing happened and he answered No again. Then he noticed a user on the machine that he never created. It was called `addmin`.
