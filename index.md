@@ -1,4 +1,5 @@
 ---
+layout: default
 title: Hackers Have Roommate Problems Too
 description: Two remote-access crews, one Windows laptop, and the fight between them.
 ---
@@ -19,7 +20,9 @@ The short version: I found two threat actors on one laptop, with no relation to 
 
 Both actors are already covered by published research (links in 0x11), mostly the delivery stage and the infrastructure. I am not going to repeat that work. What I hope to add is context from inside a victim machine: the scripts the operators ran after they got in, and evidence of one threat actor taking another one's place on the same host. That last part I did not find described anywhere.
 
-![Infrastructure map of both actors](img/infrastructure_map.svg)
+[![Infrastructure map of both actors](img/infrastructure_map.svg)](img/infrastructure_map.svg)
+
+*Click the map to open it in full size.*
 
 ## 0x01 TL;DR
 
