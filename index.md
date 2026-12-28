@@ -16,9 +16,9 @@ A friend called me and said he thinks something suspicious is going on with his 
 
 He disconnected the laptop and asked me to come and check. When I got there the PC was already offline, so all the work below is based on what the machine had recorded by then: event logs, registry, files left on the disk.
 
-Keep that black screen and the two No answers in mind. I get back to them in 0x0B, and the explanation is funnier than I expected.
+Keep that black screen and the two No answers in mind. I get back to them in 0x0C, and the explanation is funnier than I expected.
 
-Both actors are already covered by published research (links in 0x10), mostly the delivery stage and the infrastructure. I am not going to repeat that work. What I hope to add is context from inside a victim machine: the scripts the operators ran after they got in, and evidence of one threat actor taking another one's place on the same host. That last part I did not find described anywhere.
+Both actors are already covered by published research (links in 0x11), mostly the delivery stage and the infrastructure. I am not going to repeat that work. What I hope to add is context from inside a victim machine: the scripts the operators ran after they got in, and evidence of one threat actor taking another one's place on the same host. That last part I did not find described anywhere.
 
 [![Infrastructure map of both actors](img/infrastructure_map.svg)](img/infrastructure_map.svg)
 
@@ -66,9 +66,15 @@ The binaries are signed and well known, so most security products call them "rem
 
 About ninety seconds after SimpleHelp was installed it pulled a ScreenConnect client to the machine as a second channel. Two more ScreenConnect clients were added during September, each one pointing to a different relay. So Decster had four ways into this laptop.
 
-## 0x05 Recovering the scripts
+## 0x05 Defender said "removed"
 
-I was able to recover the scripts that the operator ran on the laptop, even though he deleted the files after running them. Everything in 0x06 to 0x08 comes from these scripts.
+Windows Defender did notice something. When SimpleHelp pulled the ScreenConnect client, Defender flagged the command as `Trojan:Win32/Commando.A!ml`, severity Severe. 46 seconds later it logged that the threat was removed successfully.
+
+It was not. The detection was on the `msiexec` command line and not on a file, and one second after the detection the installer's files were already on the disk. So Defender cleaned a command that had already done its job, and the client it installed kept running for the next 102 days. It looks like a race that the installer won. This was the only Defender detection in the whole log, for both actors.
+
+## 0x06 Recovering the scripts
+
+I was able to recover the scripts that the operator ran on the laptop, even though he deleted the files after running them. Everything in 0x07 to 0x09 comes from these scripts.
 
 The reason it was possible: his tools were small `.bat` and `.vbs` wrappers around a PowerShell payload, and PowerShell writes the code it is going to run into the Windows event log. This is script block logging, event 4104, and for code that looks suspicious PowerShell does it by itself. The log holds the code as PowerShell received it, so I got the payload and not the wrapper.
 
@@ -80,7 +86,7 @@ What I did:
 
 The keylogger came out as 2,478 lines this way. The attacker deleted his files, but Windows kept a copy.
 
-## 0x06 Fake PIN prompt
+## 0x07 Fake PIN prompt
 
 Two days after the infection the operator pushed a script that draws a fake "Windows Security" window with the text "Making sure it's you" and a field for the login PIN. You cannot move, minimise or close it. A timer puts it back on top every half second, and the Cancel button does nothing. What you type goes to Telegram together with the user name and the computer name:
 
@@ -90,7 +96,7 @@ The attackers were nice enough to leave their Telegram bot tokens hardcoded in e
 
 Why would he need the PIN if he already controls the machine? A remote operator gets the same lock screen as everybody else. With the PIN he can unlock the laptop at night, when nobody sits in front of it.
 
-## 0x07 Keylogger
+## 0x08 Keylogger
 
 In week twelve he pushed the keylogger. It is a PowerShell script of about 94,000 characters that deletes its own file, compiles a C# class in memory and sets a low-level keyboard hook. Every keystroke is saved with the title of the window it was typed into, and the clipboard is saved too.
 
@@ -102,7 +108,7 @@ Two days later he pushed the same script again with one change. The reports now 
 
 A few days after that, another script opened the web version of the phone's SMS app in the browser, three times. Passwords from the keylogger and one-time codes from SMS are what you need for account takeover. The phone was never paired with the browser, so all he got was the welcome page.
 
-## 0x08 The curtain
+## 0x09 The curtain
 
 On 7 December he pushed a script with this header:
 
@@ -118,7 +124,7 @@ The script covers all the monitors with the blue Windows screen: "Working on upd
 
 So the user waits for an "update" to finish while somebody works on the desktop behind it. What exactly he did there I cannot see. I can only say that this day has the most traffic of the whole 102 days.
 
-## 0x09 Takeover
+## 0x0A Takeover
 
 On 17 December at 09:16:15 my friend opened the laptop. Eighteen seconds later Decster's main ScreenConnect client reconnected to its server and right away executed a command that was queued for it, 10,541 characters long. Ten seconds later the local administrator `addmin` existed. Half a minute after that an installer and a watchdog were registered as scheduled tasks.
 
@@ -128,7 +134,7 @@ At first I assumed this was Decster again. It was not. A ScreenConnect client ac
 
 So somebody got into Decster's ScreenConnect server and used it to push his own backdoor to Decster's victim. How he got into that server I do not know. The kit itself is known. It was published in November 2026 as SCKit, and what I found matches the published indicators: the same relay domain, the same `UpdateConnect` renaming, the same "Windows Update Agent" label, port 88 and the `addmin` user. The published research describes it spreading through ScreenConnect servers of IT service providers. In my case the "service provider" was another criminal.
 
-## 0x0A The kit
+## 0x0B The kit
 
 The installer of the kit is a batch file of 566 lines, and it is easy to read because the author commented everything. The comments look like notes from debugging on other people's machines:
 
@@ -154,7 +160,7 @@ It is the standard ScreenConnect guest page with a custom theme: new name, new l
 
 One limitation I should mention. I have much less on SCKit than on Decster, and the reason is simple: his agent connected at 10:47 and by 13:37 the laptop was offline. He had less than three hours on the machine, against 102 days for Decster. So I can show his kit and his panel, but I did not see him run any post-exploitation tooling like I did for Decster.
 
-## 0x0B The fight
+## 0x0C The fight
 
 Now back to the black screen.
 
@@ -178,7 +184,7 @@ I also like the name of the second script, `Stop-ScSpreader`. You do not give a 
 
 And yes, the laptop went offline at 13:37. I did not make it up.
 
-## 0x0C Still alive?
+## 0x0D Still alive?
 
 Between 24 and 27 December I checked both infrastructures in a passive way: public DNS, scan archives and a third-party scanning service.
 
@@ -189,7 +195,7 @@ Between 24 and 27 December I checked both infrastructures in a passive way: publ
 
 For Decster the delivery side is gone but the C2 side is up, so machines that were infected before are still reachable for him. SCKit was fully working, weeks after the first public reports on the campaign.
 
-## 0x0D LLM-written code?
+## 0x0E LLM-written code?
 
 I suspect it for both kits, but I cannot prove it.
 
@@ -197,16 +203,17 @@ The keylogger report starts with an explanation that nobody writes for himself: 
 
 A careful human developer could produce the same, so I leave it as a suspicion.
 
-## 0x0E Lessons
+## 0x0F Lessons
 
 1. If you get an elevation prompt that you did not trigger, answer No. It worked here, even if this time it saved the wrong guy for an hour.
 2. Look for remote-support tools that nobody in the house or the company installed: services, scheduled tasks, folders under ProgramData. The exact names from this case are in the IoC files.
 3. A valid signature on a remote access tool says nothing about the server it connects to. Check the destination.
 4. Enable PowerShell script block logging and give the log enough space. Without it I would have had file names and nothing else.
 5. A password-protected archive that arrives by email is suspicious by itself. The password is there against your scanner.
-6. Finding one intruder does not mean there is only one. If I had stopped after Decster I would have missed half of the story.
+6. "Removed successfully" in the antivirus log is not the end of the incident. Check what the detected command already did before it was stopped.
+7. Finding one intruder does not mean there is only one. If I had stopped after Decster I would have missed half of the story.
 
-## 0x0F IoCs
+## 0x10 IoCs
 
 The full list for both actors (domains, IPs, hashes, host artifacts, Telegram bot and chat IDs) is in the repository as CSV, JSON and plain blocklists:
 
@@ -214,7 +221,7 @@ The full list for both actors (domains, IPs, hashes, host artifacts, Telegram bo
 
 A few notes on how this was done. The analysis was static only, in an offline VM, and nothing was executed. I did not log in to any attacker system and I did not use their tokens. The four Telegram bots were reported to Telegram on 27 December 2026. There are no victim details in this post or in the repository.
 
-## 0x10 Prior work
+## 0x11 Prior work
 
 These reports cover the same actors, and I recommend reading them for the delivery stage and the wider campaigns.
 
